@@ -246,7 +246,6 @@ input[type="text"], input[type="email"]{
 .radio{
     display: grid;
     grid-template-columns: 10px auto;
-    /* gap: 10px; */
     margin: 0 0 0 20px;
 }
 
@@ -256,7 +255,6 @@ button{
     border-radius: 5px;
     width: 350px;
     margin: 0 auto;
-
 }
 
 section{
