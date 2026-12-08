@@ -13,9 +13,19 @@
     box-sizing: border-box;
 }
 
-body{
+html, body{
     font-family: var(--body-font);
     color: var(--accent1-color); 
+     /* margin: 0;
+    padding: 0; */
+    width: 100%;
+    overflow-x: hidden;
+}
+
+main{
+    /* width:100%; */
+     /* border: 2px solid red; */
+    /* position: relative; */
 }
 
 header{
@@ -23,6 +33,8 @@ header{
     grid-template-columns: 80px 1fr auto ;
     align-items: center;
     gap: 10px;
+    padding: 0 5rem;
+    background-color: var(--accent2-color);
 }
 
 header nav{
@@ -34,8 +46,8 @@ header img{
     height: auto;
 }
 
-header, main, footer{
-    width: 840px;
+header, footer{
+    /* width: 840px; */
     margin: 0 auto;
 }
 
@@ -113,6 +125,7 @@ nav,article{
 .rafting-content{
     width: 100%;
     display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     gap: 10px;
     align-items: center;
     margin: 10px 0 10px 0; 
@@ -135,12 +148,14 @@ nav,article{
     height: auto;
     padding: 20px;
     margin: 10px;
+    
 }
 
 .rafting-content img {
     width: 200px;
     height: auto;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 0 0 0 7rem;
 }
 
 .section2 {
@@ -168,7 +183,7 @@ nav,article{
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 10px;
+    /* gap: 10px; */
     margin: 0;
     padding: 10px;
     border-radius: 8px;
@@ -188,11 +203,12 @@ nav,article{
 }
 
 footer {
+    width: 100%;
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
     align-items: center;
     gap: 10px;
-    padding: 2px 5px;
+    padding: 5em;
     background-color: var(--accent1-color);
     color: var(--accent2-color);
     text-align: center;
@@ -302,10 +318,9 @@ section {
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
     width: 100%;
-    max-width: 840px;
-    margin: 20px auto;
+    margin: 0px auto;
     padding: 20px;
-    background-color: var(--accent2-color);
+    /* background-color: var(--accent2-color); */
     color: var(--accent1-color);
     box-shadow: 0 0 30px gray;
     border-radius: 8px;
@@ -350,13 +365,257 @@ input[type="email"]{
     font-weight: bold;
 }
 
+.homepage{
+    /* position: relative; */
+    /* width: 100%; */
+    /* border: 7px solid red; */
+    padding-bottom: 0;
+    
+}
+.homepage img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
 
+.homepage-section{
+    padding: 2rem 5rem 5rem 0;
+    height: auto;
+    background-color: var(--accent2-color);
+    color: var(--accent1-color);
+    box-shadow: 0 0 30px gray;
+    /* border: 7px solid blue; */
+}
 
+.homepage h2{
+    text-align: center;
+    font-weight: bolder;
+    font-size: 2rem;
+    /* margin: 1.3rem 0 0 0; */
+}
+.homepage-section p{
+    text-align: center;
+    margin: 1rem auto 1rem auto;
+    width: 700px;
+    padding: 0 0 1rem 0;
+    line-height: 1.7rem;
+    
+}
 
+.homepage button{
+      margin:2rem 40% 2rem 40%;
+      padding: 1.3rem;
+      width: 300px;
+      text-align: center;
+      font-weight: bolder;
+}
 
+.fig-section{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    place-items: center;
+    align-items: center;
+    
+}
 
+.fig-section figure{
+    width: 400px;
+    height: auto;
+    gap: 10px;
+    place-items: center;
+    margin: 1rem 0 0 1rem;
+}
 
+.fig-section figure img{
+    /* display: block; */
+    width: 350px;
+    box-shadow: 0 0 30px gray; 
+    margin: 4rem 0 0 0; 
+    /* transform: scale(1.2); */
+}
 
+.fig-section figcaption{
+    margin: 2rem 0 0 0;
+    font-weight: bolder;
+}
 
+.fig-section p{
+    width: 350px;
+    font-size: smaller;
+}
 
+.fig-section button{
+    text-align: center;
+    width: 100px;
+    padding: 12px;
+}
+
+.free-para{
+    text-align: center;
+    width: 100vw;
+}
+
+.free-para h3, h4{
+    margin: 2rem 0 0 0;
+    width: 100%;
+}
+
+.free-para p{
+    margin: 0.5rem 0 0 0;
+    width: 100%;
+}
+
+hr{
+    width: 100vw;
+    border: none;
+    height: 2px;
+    margin: 3rem 0 0 0;
+    background-color: var(--secondary-color);
+}
+
+.trippage{
+ padding: 0 0 5rem 0 ;
+}
+
+.trippage h1{
+    position: absolute;
+    left: 40%;
+    top: 8rem;
+    font-weight: 900;
+    font-size: 3rem;
+    color: var(--accent2-color);
+}
+
+.btn{
+    background-color: var(--accent2-color);
+    color: var(--accent1-color);
+    font-size: 1.2rem;
+    padding: 10px 12px;
+    width: 8rem;
+    /* box-shadow: 0 0 30px gray;  */
+}
+
+.left{
+    position: absolute;
+    top: 13rem;
+    left: 50%;
+}
+
+.right{
+    position: absolute;
+    top: 13rem;
+    left: 65%;
+}
+
+.trippage img{
+    display: block;
+    width: 100%;
+    height: auto;
+
+}
+
+.trippage-section{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    place-items: center;
+    align-items: center;
+}
+.trippage-section figure{
+    width: 400px;
+    height: auto;
+    gap: 10px;
+    place-items: center;
+    margin: 1rem 0 0 1rem;
+    
+}
+
+.trippage-section figure img{
+    width: 350px;
+    box-shadow: 0 0 30px gray; 
+    margin: 4rem 0 0 0; 
+}
+
+.trippage-section figcaption{
+    margin: 1rem 0 0 0;
+    font-weight: bolder;
+}
+
+.trippage-section2{
+    width: 100%;
+    height: auto;
+    background-color: var(--accent2-color);
+    color: var(--accent1-color);
+    position: relative;
+    padding: 2rem 0 3rem 2rem;
+    margin: 5rem 2rem 0 2rem;
+}
+
+.trippage-section2 img{
+    width: 500px;
+    height: auto;
+    margin: 1rem 0 0 10rem;
+}
+
+.trippage-para{
+    width: 500px;
+    height: auto;
+    background-color: var(--secondary-color);
+    color: var(--accent1-color);
+    margin: 2rem 2rem 0 2rem;
+    padding: 2rem 3rem 2rem 3rem;
+    line-height: 1.7rem;
+    position: absolute;
+    bottom: 5.7rem;
+    left: 48%;
+    text-align: center;
+}
+
+.trippage-para button{
+    background-color: var(--accent2-color);
+    width: 5rem;
+    color: var(--accent1-color);
+    margin: 1rem 8rem 0 10rem;
+}
+
+/* Hoover Selector */
+.fig-section figure:hover{
+    box-shadow: 0 0 30px gray;
+    font-size: 1.3rem;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+    transform: scale(1);
+}
+
+.homepage-section button:hover{
+    box-shadow: 0 0 10px gray;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.trippage-para button:hover{
+    box-shadow: 0 0 30px gray;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: var(--accent1-color);
+    color: var(--accent2-color);
+}
+
+.trippage-section figure:hover{
+    /* font-size: 5rem; */
+    cursor: pointer;
+    font-size: larger;
+    /* background-color: var(--accent2-color); */
+    transform: scale(1.2);
+}
+
+.btn:hover{
+    box-shadow: 0 0 30px gray;
+    cursor: pointer;
+    border-radius: 8px;
+    transform: scale(1.2)
+}
 
