@@ -320,7 +320,6 @@ section {
     width: 100%;
     margin: 0px auto;
     padding: 20px;
-    /* background-color: var(--accent2-color); */
     color: var(--accent1-color);
     box-shadow: 0 0 30px gray;
     border-radius: 8px;
@@ -332,7 +331,6 @@ section {
     padding: 15px;
     border-bottom: 1px solid var(--secondary-color);
 }
-
 
 .contact-section figure {
     display: flex;
@@ -365,10 +363,11 @@ input[type="email"]{
     font-weight: bold;
 }
 
+/* -------------------------------------------------------------------- */
+
+/* Home HTML */
 .homepage{
-    /* position: relative; */
-    /* width: 100%; */
-    /* border: 7px solid red; */
+   
     padding-bottom: 0;
     
 }
@@ -474,6 +473,9 @@ hr{
     background-color: var(--secondary-color);
 }
 
+/* -------------------------------------------------------------------- */
+
+/* Trips HTML */
 .trippage{
  padding: 0 0 5rem 0 ;
 }
@@ -579,6 +581,8 @@ hr{
     margin: 1rem 8rem 0 10rem;
 }
 
+/* -------------------------------------------------------- */
+
 /* Hoover Selector */
 .fig-section figure:hover{
     box-shadow: 0 0 30px gray;
@@ -605,10 +609,8 @@ hr{
 }
 
 .trippage-section figure:hover{
-    /* font-size: 5rem; */
     cursor: pointer;
     font-size: larger;
-    /* background-color: var(--accent2-color); */
     transform: scale(1.2);
 }
 
